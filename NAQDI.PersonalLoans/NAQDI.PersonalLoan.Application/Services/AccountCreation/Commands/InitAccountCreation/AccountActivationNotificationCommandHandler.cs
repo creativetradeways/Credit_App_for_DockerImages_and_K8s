@@ -1,0 +1,71 @@
+﻿using Credit.Shared.Helpers;
+using CREDIT.Application.DTO.Dto.AccountCreation.Output;
+using CREDIT.Core;
+using CREDIT.Core.Entities.AccountCreation;
+using CREDIT.Core.Entities.Users;
+using CREDIT.Core.Global;
+using CREDIT.Core.Helpers;
+using CREDIT.Core.UnitOfWork;
+using CREDIT.Integration.Application.Services.Interfaces;
+using CREDIT.PersonalLoan.Application.Services.AccountCreation.Commands.InitAccountCreation;
+using MediatR;
+using System;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace CREDIT.PersonalLoan.Application.Services.AccountCreation.Commands.InitAccountCreation
+{
+
+    public class InitAccountCreationCommandHandler : IRequestHandler<InitAccountCreationCommand, AccountCreationDTO>
+    {
+         
+        private readonly IUnitOfWork _unitOfWork;
+        private readonly GlobalInfo _globalInfo; 
+        private readonly IDakhleeService _dakhleeService;
+        private readonly IUtilities _utilities;
+        private readonly AppSettingsConfiguration _settings;
+        public InitAccountCreationCommandHandler(IUnitOfWork unitOfWork,
+            GlobalInfo globalInfo, 
+            IDakhleeService dakhleeService,
+            IUtilities utilities,
+            AppSettingsConfiguration settings)
+        {
+            _unitOfWork = unitOfWork;
+            _globalInfo = globalInfo; 
+            _dakhleeService = dakhleeService;
+            _utilities = utilities;
+            _settings = settings;
+        }
+        public async Task<AccountCreationDTO> Handle(InitAccountCreationCommand request, CancellationToken token)
+        {
+            var output = new AccountCreationDTO();
+            User user = await _unitOfWork.User.GetByIdAsync(_globalInfo.UserId, token);
+            if (user != null)
+            {
+                var dakhleeClientOutput = await _dakhleeService.GetDakhleeClientByNin(user.ClientId, token);
+                if (!(dakhleeClientOutput == null))
+                {
+                    user.DakhleeClientId = (int)dakhleeClientOutput.Id;
+                    if (dakhleeClientOutput.IsGoverment == true)
+                    {
+                        output.Allowances = Convert.ToDecimal(dakhleeClientOutput.TotalAllownces);
+                        output.BaiscMonthlySalary = Convert.ToDecimal(dakhleeClientOutput.BasicSalary);
+                        output.JobSectorCode = 1;
+                    }
+                    else
+                    {
+                       // output.Allowances = (dakhleeClientOutput.OtherAllowance.HasValue || dakhleeClientOutput.HousingAllowance.HasValue) ? (dakhleeClientOutput.OtherAllowance + dakhleeClientOutput.HousingAllowance) : null;
+                      //  output.BaiscMonthlySalary = dakhleeClientOutput.BasicWage.HasValue ? dakhleeClientOutput.BasicWage : null;
+                        output.Allowances = (Convert.ToDecimal(dakhleeClientOutput.OtherAllowance)>0 || Convert.ToDecimal(dakhleeClientOutput.HousingAllowance)>0) ? (Convert.ToDecimal(dakhleeClientOutput.OtherAllowance) + Convert.ToDecimal(dakhleeClientOutput.HousingAllowance)) : null;
+                        output.BaiscMonthlySalary = Convert.ToDecimal(dakhleeClientOutput.BasicWage) > 0 ? Convert.ToDecimal(dakhleeClientOutput.BasicWage) : null;
+                        output.JobSectorCode = 2;
+                    }
+                }
+                output.ReferenceID = _utilities.GetNewReferenceId();
+                output.ClientID = request. input.ClientId;
+                output.ClientDateOfBirth = request.input.ClientDateOfBirth;
+            }
+            return output;
+        }
+    }
+}

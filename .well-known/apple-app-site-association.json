@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appID": "V4XDG2U334.com.credit.app.ios",
+        "paths": [ "/open/*"]
+      }
+    ]
+  }
+}

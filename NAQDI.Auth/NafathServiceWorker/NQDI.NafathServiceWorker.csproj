@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-NafathServiceWorker-5385ade8-c29f-4fe5-8297-2abe8e26e333</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="6.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="6.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NAQDI.Auth.Application\NAQDI.Auth.Application.csproj" />
+    <ProjectReference Include="..\NAQDI.Auth.Core\NAQDI.Auth.Core.csproj" />
+    <ProjectReference Include="..\NAQDI.Auth.Infrastructure\NAQDI.Auth.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

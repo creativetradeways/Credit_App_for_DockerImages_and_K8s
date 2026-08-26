@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ref", "ref", "{0AF85359-E025-4990-9BE6-D3CEA9938F6F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Auth.Application", "..\NAQDI.Auth\NAQDI.Auth.Application\NAQDI.Auth.Application.csproj", "{2669BFF8-C636-437B-8883-0D35FAE0654D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.CreditCard.API", "NAQDI.CreditCard.API\NAQDI.CreditCard.API.csproj", "{BC5E89F9-9BE9-44AA-BED2-9A764510C459}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.CreditCard.Application", "NAQDI.CreditCard.Application\NAQDI.CreditCard.Application.csproj", "{434A9CED-DF64-46D2-AEE9-5B498A7E65EF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Core", "..\NAQDI.Core\NAQDI.Core.csproj", "{4AC01B59-E92E-4E53-9D29-9BA3281461B3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Infrastructure", "..\NAQDI.Infrastructure\NAQDI.Infrastructure.csproj", "{6F796DBB-5355-4978-95F4-01DB8D5BDD00}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Application.DTO", "..\NAQDI.Application.DTO\NAQDI.Application.DTO.csproj", "{95339407-B4AF-49E0-8752-38F534EFA20A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2669BFF8-C636-437B-8883-0D35FAE0654D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2669BFF8-C636-437B-8883-0D35FAE0654D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2669BFF8-C636-437B-8883-0D35FAE0654D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2669BFF8-C636-437B-8883-0D35FAE0654D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC5E89F9-9BE9-44AA-BED2-9A764510C459}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC5E89F9-9BE9-44AA-BED2-9A764510C459}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC5E89F9-9BE9-44AA-BED2-9A764510C459}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC5E89F9-9BE9-44AA-BED2-9A764510C459}.Release|Any CPU.Build.0 = Release|Any CPU
+		{434A9CED-DF64-46D2-AEE9-5B498A7E65EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{434A9CED-DF64-46D2-AEE9-5B498A7E65EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{434A9CED-DF64-46D2-AEE9-5B498A7E65EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{434A9CED-DF64-46D2-AEE9-5B498A7E65EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AC01B59-E92E-4E53-9D29-9BA3281461B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AC01B59-E92E-4E53-9D29-9BA3281461B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AC01B59-E92E-4E53-9D29-9BA3281461B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AC01B59-E92E-4E53-9D29-9BA3281461B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F796DBB-5355-4978-95F4-01DB8D5BDD00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F796DBB-5355-4978-95F4-01DB8D5BDD00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F796DBB-5355-4978-95F4-01DB8D5BDD00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F796DBB-5355-4978-95F4-01DB8D5BDD00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95339407-B4AF-49E0-8752-38F534EFA20A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95339407-B4AF-49E0-8752-38F534EFA20A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95339407-B4AF-49E0-8752-38F534EFA20A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95339407-B4AF-49E0-8752-38F534EFA20A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2669BFF8-C636-437B-8883-0D35FAE0654D} = {0AF85359-E025-4990-9BE6-D3CEA9938F6F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7D66B1EC-D350-4087-BE08-D324A6EBAD51}
+	EndGlobalSection
+EndGlobal

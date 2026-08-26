@@ -1,0 +1,85 @@
+﻿using System.Collections.Generic;
+
+namespace NAQDI.Core.Global
+{
+    public static class AppExceptions
+    {
+        public static IDictionary<int, string[]> ExceptionMessages = new Dictionary<int, string[]>()
+        {
+            {1, new string[]{"Record Not Existed" , "سجل غير موجود"}  },
+            {2,  new string[]{"Model is not valid", " هذا الطلب غير صحيح"} },
+            {3,  new string[]{"Not Authorized" , " غير مسموح "} },
+            {4,  new string[]{"A property called {0} can't be accessed for type {1}." , " "} },
+            {5,  new string[]{"Username or password incorrect!", " رقم الهوية او كلمة المرور غير صحيحه"} },
+            {6,  new string[]{"Cannot delete the user" , "لا يمكن حذف المستخدم "} },
+            {7,  new string[]{"Record is already existed!" , "هذا السجل موجود بالفعل"} },
+            {8,  new string[]{"Record creation failed! Please check the record details and try again." , "لا يمكن اضافة السجل برجاء مراجعة البيانات و المحاولة فى وقت لاحق"} },
+            {9,  new string[]{"Record update failed! Please check the record details and try again." , "لا يمكن تعديل السجل برجاء مراجعة البيانات و المحاولة فى وقت لاحق " } },
+            {10, new string[]{ "Record delete failed!" , "لم يتم الحذف بنجاح"} },
+            {11, new string[]{ "Record name already existed" , "هذا الاسم موجود بالفعل "} },
+            {12, new string[]{ "Record email already existed" , " هذا البريد موجود بالفعل"} },
+            {13, new string[]{ "Tenancy name already existed" , "اسم المستأجر موجود بالفعل "} },
+            {14, new string[]{ "Tenant expected!" , " "} },
+            {15, new string[]{ "Tenant cannot be zero!" , " "} },
+            {16, new string[]{ "Attachments Required" , "المرفقات مطلوبة"} },
+            {17, new string[]{ "Could Not Move Files" , "لا يمكن نقل الملفات  "} },
+            {18, new string[]{ "Mapper Issue" , "يوجد مشكله فى "} },
+            {19, new string[]{ "InCorrect File Length" , "حجم الملف غير صحيح"} },
+            {20, new string[]{"PhoneNumberAlreadyExist" , " رقم الهاتف موجود بالفعل"} },
+            {21, new string[]{"EmailAlreadyExist" , "البريد الالمترونى موجود بالفعل "} },
+            {22, new string[]{"ClientIdAlreadyExist" , "رقم الهوية موجود بالفعل "} },
+            {23, new string[]{"YakeenClientNotFound" , "لا يمكن الحصول عل بيانات يقين "} },
+            {24, new string[]{ "ElmClientNotFound", "لا يمكن الحصول على بيانات علم "} },
+            {25, new string[]{ "OtpNotFound" , "كود التفعيل غير موجود "} },
+            {26, new string[]{ "OtpNotMath" , "كود التفعيل غير متطابق "} },
+            {27, new string[]{"OtpExpired" , "تم انتهاء صلاحية كود التفعيل "} },
+            {28, new string[]{"Send Mail Failed" , "لم يتم ارسال البريد الالكترونى بنجاح "} },
+            {29, new string[]{"Send SMS Failed" , "لم يتم ارسال الرسالة بنجاح "} },
+            {30, new string[]{"Email Expired" , "تم انتهاء صلاحية البريد "} },
+            {31, new string[]{"User Not Found" , "هذا المستخدم غير موجود"} },
+            {32, new string[]{"Email Already Confirmed" , " تم تأكيد البريد الالكترونى"} },
+            {33, new string[]{"Password Alreay in Use" , "لا يمكن استخدام كلمه المرور "} },
+            {34, new string[]{"Key Not Valid" , "كود التفعيل غير صحيح"} },
+            {35, new string[]{"User is Locked" , "تم ايقاف هذا المستخدم "} },
+            { 36 , new string[]{"User Not Active for 3 months", "هذا المستخدم غير مفعل لمده 3 اشهر"} },
+            { 37 , new string[]{"User phone is Not confirmed", " لم يتم تأكيد رقم الهاتف"} },
+            { 38 , new string[]{"User Email is Not confirmed", "لم يتم تفعيل البريد الالكترونى "} },
+            { 39 , new string[]{"User Login Data Not Correct", " بيانات الدخول غير صحيحة"} },
+            { 40 , new string[]{"Failed To generate user session for User", "لم يتم انشاء جلسة للمستخدم بنجاح "} },
+            { 41 ,  new string[]{"Empty Response", "رد فارغ"} },
+            {42, new string[]{"Provider Not Found", "هذا الممول غير موجود "} },
+            {43, new string[]{"Inquiry Not Found", "هذا الطلب غير موجود"} },
+            {44, new string[]{"Failed To Get Funding", "لم يتم الحصول على عروض بنجاح"} },
+            {45, new string[]{"Failed To Save Funding Response", " لم يتم الطفظ بنجاح برجاء المحاولة مره اخرى"} },
+            {46, new string[]{"Item Not Found", "هذا السجل غير موجود "} },
+            {47, new string[]{"Item Already Exist", "هذا السجل موجود بالفعل"} },
+            {48, new string[]{"IBAN Not Valid", "رقم ال IBAN غير صحيح"} }, 
+            {49, new string[]{"Otp Not Confirmed", "لم يتم تأكيد كود التفعيل"} },            
+            {50, new string[]{ "Failed To Send Final Approval" , " فشل ارسال طلب التأكيد"} },
+            {51, new string[]{ "Disclaimer Should Be Checked" , "يجب الموافقة على منح حق الاستعلام اولا"} },
+            {52,  new string[]{  "Quotion Response NotExist {0}" , "هذا العرض غير موجود "} },
+            { 53, new string[]{   "No Active Loans for user Exist", " لا يوجد طلبات تمويل فعالة"} },
+            {54, new string[]{"External Id Not Exist", "رقم المرجع خير موجود"} },
+            {55, new string[]{"ReferenceId Not Valid", " رقم المرجع غير صحيح "} },
+            {56, new string[]{"QuotationNo Not Valid", "رقم الطلب غير صحيح"} },
+            {57, new string[]{"Quotation ExpiryDate Not Valid", "تاريخ انتهاء الطلب غير صحيح"} },
+            {58, new string[]{"Loan Start Date Not Valid", "تاري بدايه التمويل غير صحيح"} },
+            {59, new string[]{"Loan End Date Not Valid", "تاريخ نهاية التمويل غير صحيح"} },
+            {60, new string[]{"Please enter IBAN first", "برجاء قم بادخال رقم ال IBAN اولا"} },
+            {61, new string[]{"Can't Get Funding untill 24 hours" , "لا يمكن الحصول على التمويل حتى 24 ساعة\r\n" } },
+            {62, new string[]{ "Failed To Submit Attachments", "لم يتم ارسال المرفقات بنجاح برجاء المحاولة وقت لاحق" } },
+            {63, new string[]{ "ClientId Is Required", "رقم الهوية مطلوب" } },
+            {64, new string[]{ "ExternalId Is Required", "رقم المرجع مطلوب" } },
+            {65, new string[]{ "ProviderId Is Required", "رقم الممول مطلوب" } },
+            { 66 , new string[]{ "No Provider Requested Files Existed", "لا يوجد مرفقات مطلوبة من البنك" } },
+            {67, new string[]{ "Couldn't get data from Dakhlee service", "لم يتم العثور على بيانات فى خدمة دخلى" } },
+            { 68 , new string[]{ "Dear The entered mobile number doesn’t belong to the ID number above.", "عزيزي إن رقم الهاتف المدخل غير مرتبط برقم الهوية اعلاه" } },
+            { 69 , new string[]{ "Yakeen Address Not Found", "لا توجد بيانات للعنوان في خدمه يقين" } },
+            { 70 , new string[]{ "Simah client Report Not Found", "لا توجد بيانات للعميل في خدمه سما" } }
+
+
+
+
+        };
+    }
+}

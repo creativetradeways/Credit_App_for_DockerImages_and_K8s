@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: integration-api-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: integration-api-deployment
+  template:
+    metadata:
+      labels:
+        app: integration-api-deployment
+    spec:
+      containers:
+      - name: integration-api-container
+        image: cred-int-img-1:local
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8080

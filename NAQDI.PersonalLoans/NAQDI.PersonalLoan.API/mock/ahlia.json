@@ -1,0 +1,34 @@
+{
+  "referenceId": "bd06ererd4223sd",
+  "statusCode": "1",
+  "errors": [],
+  "quotationNo": "58553362",
+  "quotationExpiryDate": "2023-08-13",
+  "maxLimitOfFinancing": "700000",
+  "adminFees": "90",
+  "loanStartDate": "2023-08-13",
+  "loanEndDate": "2028-08-13",
+  "annualInterest": "5",
+  "amountFinancing": "200000",
+  "totalAmountFinancing": "200090",
+  "monthlyPayment": "4500",
+  "profitRate": "8",
+  "financePeriod": "5",
+  "interestRateType": "true",
+  "attachmentfromfinanceprovider": [],
+  "attachmentToUploadByClient": [
+    {
+      "AttachmentCode": "1",
+      "AttachmentNameAr": "test11",
+      "AttachmentNameEn": "test11"
+    },
+    {
+      "AttachmentCode": "2",
+      "AttachmentNameAr": "test22",
+      "AttachmentNameEn": "test22"
+    }
+  ],
+  "thereIsAccount": "true",
+  "salaryAccount": "true",
+  "requierdOpenAccount": "false"
+}

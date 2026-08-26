@@ -1,0 +1,368 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AttachmentsRequired" xml:space="preserve">
+    <value>المرفقات مطلوبة</value>
+  </data>
+  <data name="ClientIdAlreadyExist" xml:space="preserve">
+    <value>رقم الهوية موجود بالفعل</value>
+  </data>
+  <data name="CouldNotMoveFiles" xml:space="preserve">
+    <value>لا يمكن نقل الملفات</value>
+  </data>
+  <data name="DakhleeClientNotFound" xml:space="preserve">
+    <value>لم يتم العثور على بيانات من خدمة دخلى</value>
+  </data>
+  <data name="DeviceNotFound" xml:space="preserve">
+    <value>الجهاز غير موجود</value>
+  </data>
+  <data name="DisclaimerError" xml:space="preserve">
+    <value>برجاء الموافقة علي الشروط والاحكام</value>
+  </data>
+  <data name="EmailAlreadyConfirmed" xml:space="preserve">
+    <value>تم تأكيد البريد الالكترونى بالفعل</value>
+  </data>
+  <data name="EmailAlreadyExist" xml:space="preserve">
+    <value>البريد الالكترونى موجود بالفعل</value>
+  </data>
+  <data name="EmailExpired" xml:space="preserve">
+    <value>انتهت صلاحية الرابط</value>
+  </data>
+  <data name="EmptyResponse" xml:space="preserve">
+    <value>رد فارغ</value>
+  </data>
+  <data name="FailedGenerateUserSession" xml:space="preserve">
+    <value>لم يتم انشاء جلسة للمستخدم بنجاح</value>
+  </data>
+  <data name="InCorrectFileLength" xml:space="preserve">
+    <value>حجم الملف غير صحيح</value>
+  </data>
+  <data name="InvalidActivationKey" xml:space="preserve">
+    <value>كود التفعيل غير صحيح</value>
+  </data>
+  <data name="InvalidUserType" xml:space="preserve">
+    <value>نوع المستخدم غير صحيح</value>
+  </data>
+  <data name="KeyNotValid" xml:space="preserve">
+    <value>الرابط غير صالح</value>
+  </data>
+  <data name="MailRegestiredWithAnotherClient" xml:space="preserve">
+    <value>عزيزي {0} إن البريد المدخل مستخدم مسبقآ، نأمل إدخال بريد إلكتروني جديد</value>
+  </data>
+  <data name="MapperIssue" xml:space="preserve">
+    <value>يوجد مشكله فى</value>
+  </data>
+  <data name="MaxDevicesForUserReached" xml:space="preserve">
+    <value>تجاوز الحد الأقصى لتسجيل الدخول من جهاز جديد
+
+تم الوصول إلى الحد الأقصى المسموح به لعدد الأجهزة المرتبطة بحسابك.
+
+إذا كنت بحاجة إلى مساعدة أو لديك أي أسئلة، فيرجى الاتصال بفريق الدعم عبر القنوات التالية:
+
+ الرقم الموحد: 920000000000 
+
+المحادثة المباشرة: ………………….
+
+ البريد الألكتروني: info@credit.sa|</value>
+  </data>
+  <data name="ModelNotValid" xml:space="preserve">
+    <value>بيانات غير صحيحة</value>
+  </data>
+  <data name="NotAuthorized" xml:space="preserve">
+    <value>غير مسموح</value>
+  </data>
+  <data name="OTPAfterOneMinute" xml:space="preserve">
+    <value> كلمة السر المؤقتة بعد 1 دقيقه</value>
+  </data>
+  <data name="OtpExpired" xml:space="preserve">
+    <value>تم انتهاء صلاحية كود التفعيل</value>
+  </data>
+  <data name="OtpNotFound" xml:space="preserve">
+    <value>كود التفعيل غير صحيح</value>
+  </data>
+  <data name="OtpNotMatch" xml:space="preserve">
+    <value>كود التفعيل غير متطابق</value>
+  </data>
+  <data name="PasswordAlreayUsed" xml:space="preserve">
+    <value>كلمة المرور مستخدمه من قبل برجاء اختيار كلمة مرور أخرى</value>
+  </data>
+  <data name="PasswordFormatNotValid" xml:space="preserve">
+    <value>(” @! {}&amp;$&lt;&gt;=”) يجب أن تحتوي كلمة المرور على الأقل أحرف كبيرة، صغيرة، أرقام، رموز</value>
+  </data>
+  <data name="PasswordIdentical" xml:space="preserve">
+    <value>يجب تسجيل رقم سري جديد</value>
+  </data>
+  <data name="PasswordMismatch" xml:space="preserve">
+    <value>الرقم السري غير متطابق</value>
+  </data>
+  <data name="PasswordRequiresDigit" xml:space="preserve">
+    <value>(” @! {}&amp;$&lt;&gt;=”) يجب أن تحتوي كلمة المرور على الأقل أحرف كبيرة، صغيرة، أرقام، رموز</value>
+  </data>
+  <data name="PasswordRequiresNonAlphanumeric" xml:space="preserve">
+    <value>(” @! {}&amp;$&lt;&gt;=”) يجب أن تحتوي كلمة المرور على الأقل أحرف كبيرة، صغيرة، أرقام، رموز</value>
+  </data>
+  <data name="PasswordRequiresUpper" xml:space="preserve">
+    <value>(” @! {}&amp;$&lt;&gt;=”) يجب أن تحتوي كلمة المرور على الأقل أحرف كبيرة، صغيرة، أرقام، رموز</value>
+  </data>
+  <data name="PhoneNoNotBelongToUser" xml:space="preserve">
+    <value>عزيزي إن رقم الهاتف المدخل غير مرتبط برقم الهوية اعلاه</value>
+  </data>
+  <data name="PhoneNumberAlreadyExist" xml:space="preserve">
+    <value>رقم الهاتف موجود بالفعل</value>
+  </data>
+  <data name="PhoneNumberNotCorrect" xml:space="preserve">
+    <value>تعذّر إكمال عملية التحقق من البيانات المدخلة. يرجى التأكد من البيانات والمحاولة مرة أخرى.</value>
+  </data>
+  <data name="PhoneRegestiredWithAnotherClient" xml:space="preserve">
+    <value>عزيزي {0} إن الهاتف المدخل مستخدم مسبقآ، نأمل إدخال هاتف جديد</value>
+  </data>
+  <data name="ProviderIdIsRequired" xml:space="preserve">
+    <value>كود الجهة التمويلية مطلوب</value>
+  </data>
+  <data name="RecordAlreadyExist" xml:space="preserve">
+    <value>هذا السجل موجود بالفعل</value>
+  </data>
+  <data name="RecordCannotBeDelete" xml:space="preserve">
+    <value>لا يمكن حذف المستخدم</value>
+  </data>
+  <data name="RecordCreationFailed" xml:space="preserve">
+    <value>لا يمكن اضافة السجل برجاء مراجعة البيانات و المحاولة فى وقت لاحق</value>
+  </data>
+  <data name="RecordDeleteFailed" xml:space="preserve">
+    <value>لم يتم الحذف بنجاح</value>
+  </data>
+  <data name="RecordEmailAlreadyExist" xml:space="preserve">
+    <value>هذا البريد موجود بالفعل</value>
+  </data>
+  <data name="RecordNameAlreadyExist" xml:space="preserve">
+    <value>هذا الاسم موجود بالفعل</value>
+  </data>
+  <data name="RecordNotExist" xml:space="preserve">
+    <value>هذا السجل غير موجود</value>
+  </data>
+  <data name="RecordUpdateFailed" xml:space="preserve">
+    <value>لا يمكن تعديل السجل برجاء مراجعة البيانات و المحاولة فى وقت لاحق</value>
+  </data>
+  <data name="SendMailFailed" xml:space="preserve">
+    <value>لم يتم ارسال البريد الالكترونى</value>
+  </data>
+  <data name="SendSMSFailed" xml:space="preserve">
+    <value>لم يتم ارسال الرسالة</value>
+  </data>
+  <data name="SmsSettingsNotExist" xml:space="preserve">
+    <value>اعدادات الرسالئل غير صحيحة</value>
+  </data>
+  <data name="TenancyNameAlreadyExist" xml:space="preserve">
+    <value>اسم المستأجر موجود بالفعل</value>
+  </data>
+  <data name="UserBlackListed" xml:space="preserve">
+    <value>عزيزي العميل، نظرا لسياسات الجهات التمويلية عبر منصة كردت فإنك لم تتمكن من الحصول على أي عرض تمويلي، لمزيد من المساعدة تواصل معنا عبر</value>
+  </data>
+  <data name="UserBlockedFromNafath" xml:space="preserve">
+    <value>لقد تم تعطيل حسابك مؤقتًا بسبب محاولات التحقق من صحة نفاذ غير الناجحة</value>
+  </data>
+  <data name="UserDeleted" xml:space="preserve">
+    <value>تم حذف الحساب الخاص بيك . لا يمكنك تسجيل الدخول الان</value>
+  </data>
+  <data name="UserEmailNotconfirmed" xml:space="preserve">
+    <value>لم يتم تفعيل البريد الالكترونى</value>
+  </data>
+  <data name="UserIsLocked" xml:space="preserve">
+    <value>عزيزي ، بسبب محاولات تسجيل الدخول الفاشلة ، تم تعطيل حسابك ، لإعادة تعيين كلمة المرور الخاصة بك</value>
+  </data>
+  <data name="UserLoginDataNotCorrect" xml:space="preserve">
+    <value>الهوية المدخلة أو كلمة المرور غير صحيحة، يرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="UserNotActiveFor3Months" xml:space="preserve">
+    <value>هذا المستخدم غير مفعل لمده 3 شهور</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>هذا المستخدم غير موجود</value>
+  </data>
+  <data name="UserPhoneNotActiveConfirmed" xml:space="preserve">
+    <value>لم يتم تأكيد رقم الهاتف</value>
+  </data>
+  <data name="WrongCredentials" xml:space="preserve">
+    <value>معلومات الدخول غير صحيحة</value>
+  </data>
+  <data name="YakeenAddressNotFound" xml:space="preserve">
+    <value> لم يتم الحصول على بيانات العنوان من يقين</value>
+  </data>
+  <data name="YakeenClientNotFound" xml:space="preserve">
+    <value>لم يتم العثور على بيانات من خدمة يقين</value>
+  </data>
+  <data name="resetPasswordMsg" xml:space="preserve">
+    <value>تم إرسال بريد الكتروني، في حال وجود الايميل لدينا.</value>
+  </data>
+  <data name="OtpLocked" xml:space="preserve">
+    <value>تم قفل رمز التحقق مؤقتًا. يُرجى المحاولة مرة أخرى بعد 5 دقائق</value>
+  </data>
+  <data name="InvalidOperation" xml:space="preserve">
+    <value>عملية غير صحيحة</value>
+  </data>
+  <data name="ProviderUsersReachLimit" xml:space="preserve">
+    <value>تم الوصول إلى الحد الأقصى لعدد المستخدمين لهذا المزود.
+</value>
+  </data>
+  <data name="DashboardUserLoginDataNotCorrect" xml:space="preserve">
+    <value>البريد الالكتروني أو كلمة المرور غير صحيحة، يرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="UserBlocked" xml:space="preserve">
+    <value>تم حظره من قبل المسؤول</value>
+  </data>
+  <data name="EmailFormatNotValid" xml:space="preserve">
+    <value>البريد الإلكتروني غير صالح</value>
+  </data>
+  <data name="FieldIsRequired" xml:space="preserve">
+    <value>هذا الحقل مطلوب</value>
+  </data>
+  <data name="ModelValidationError" xml:space="preserve">
+    <value> </value>
+  </data>
+  <data name="OtpFormatNotValid" xml:space="preserve">
+    <value>رمز التحقق غير صالح</value>
+  </data>
+  <data name="UserAlreadyExists" xml:space="preserve">
+    <value>المستخدم موجود بالفعل</value>
+  </data>
+  <data name="UserNotLoggedIn" xml:space="preserve">
+    <value>عذرًا! يبدو أنك غير مسجل الدخول. من فضلك سجل الدخول للمتابعة</value>
+  </data>
+  <data name="UserMustBeAdmin" xml:space="preserve">
+    <value>عذرًا! هذا الاجراء خاص بالمسؤول. </value>
+  </data>
+  <data name="RoleNotExist" xml:space="preserve">
+    <value>دور المستخدم غير موجود.</value>
+  </data>
+  <data name="PINAccountLocked" xml:space="preserve">
+    <value>الحساب مقفل، حاول مرة أخرى بعد {0} دقائق</value>
+  </data>
+  <data name="PINInvalidFormat" xml:space="preserve">
+    <value>رمز PIN غير صالح</value>
+  </data>
+  <data name="PINMatched" xml:space="preserve">
+    <value>تم مطابقة رمز التعريف الشخصي بنجاح</value>
+  </data>
+  <data name="InvalidPIN" xml:space="preserve">
+    <value>تنسيق رمز PIN غير صالح</value>
+  </data>
+  <data name="PINError" xml:space="preserve">
+    <value>حدث خطأ أثناء التحقق من رمز PIN</value>
+  </data>
+</root>

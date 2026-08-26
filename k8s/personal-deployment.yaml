@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: personal-api-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: personal-api-deployment
+  template:
+    metadata:
+      labels:
+        app: personal-api-deployment
+    spec:
+      containers:
+      - name: personal-api-container
+        image: cred-personal-img-1:local
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8080

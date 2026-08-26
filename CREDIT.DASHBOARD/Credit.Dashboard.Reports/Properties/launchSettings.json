@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "Credit.Dashboard.Reports.Server": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_SYSTEM_GLOBALIZATION_INVARIANT": "true"
+      },
+      "applicationUrl": "https://localhost:49837;http://localhost:49838",
+      
+
+    }
+  }
+
+}

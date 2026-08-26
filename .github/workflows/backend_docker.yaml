@@ -1,0 +1,72 @@
+name: Backend Docker Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Login to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # =========================
+      # AUTH
+      # =========================
+
+      - name: Build Auth Image
+        run: |
+          docker build \
+            -f NAQDI.Auth/NAQDI.Auth.API/Dockerfile \
+            -t ghcr.io/${{ github.repository_owner }}/cred-auth-img:latest \
+            .
+
+      - name: Push Auth Image
+        run: |
+          docker push ghcr.io/${{ github.repository_owner }}/cred-auth-img:latest
+
+      # =========================
+      # INTEGRATION
+      # =========================
+
+      - name: Build Integration Image
+        run: |
+          docker build \
+            -f NAQDI.Integration/NAQDI.Integration.API/Dockerfile \
+            -t ghcr.io/${{ github.repository_owner }}/cred-int-img:latest \
+            .
+
+      - name: Push Integration Image
+        run: |
+          docker push ghcr.io/${{ github.repository_owner }}/cred-int-img:latest
+
+      # =========================
+      # GATEWAY
+      # =========================
+
+      - name: Build Gateway Image
+        run: |
+          docker build \
+            -f Gateway/Dockerfile \
+            -t ghcr.io/${{ github.repository_owner }}/yarp-gateway-img:latest \
+            .
+
+      - name: Push Gateway Image
+        run: |
+          docker push ghcr.io/${{ github.repository_owner }}/yarp-gateway-img:latest

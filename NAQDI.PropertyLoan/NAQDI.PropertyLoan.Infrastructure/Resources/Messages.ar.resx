@@ -1,0 +1,1639 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accepted" xml:space="preserve">
+    <value>قبول</value>
+  </data>
+  <data name="EmailBodyConfirmPasswordChange" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt;   اعادة تعيين كلمة المرور&lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عميلنا العزيز #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+         تم تغيير كلمةالمرور لحسابك الخاص بك  في نقدي بنجاح في يوم
+		 #DAY#
+		 تاريخ#DATE#
+
+ألم تقم بهذا ؟ تأكد من تغيير كلمة المرور الخاصة بك الأن.
+
+        &lt;/div&gt;
+		&lt;br/&gt; 
+        &lt;a href="#URL#" class="btn body-text"&gt;
+         تغيير كلمة المرور
+        &lt;/a&gt;
+     &lt;div class="body-text"&gt;
+	     تحياتنا
+		 نقدى 
+         
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+            خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailBodyDecactivateEmail" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt; ايقاف البريد الالكترونى &lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عميلنا العزيز #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+         تم تعطيل الحساب الخاص بكم في نقدي بسبب عدم تسجيل الدخول لمدة 3 أشهر متتالية، الرجاء النقر فوق الزر أدناه لإعادة تنشيط حساب المستخدم الخاص بكم
+		 
+        &lt;/div&gt;
+		&lt;br/&gt; 
+        &lt;a href="#URL#" class="btn body-text"&gt;
+          تنشيط البريد الالكترونى
+        &lt;/a&gt;
+     &lt;div class="body-text"&gt;
+	     
+         تحياتنا
+		 نقدى
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+            خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailBodyForgetpassword" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt;   اعادة تعيين كلمة المرور&lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عميلنا العزيز #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+        الرجاء النقر فوق الزر أدناه لأعادة تعيين كلمة المرور الخاصة بحسابك في نقدي.
+
+        &lt;/div&gt;
+		&lt;br/&gt; 
+        &lt;a href="#URL#" class="btn body-text"&gt;
+          تعيين كلمة المرور
+        &lt;/a&gt;
+     &lt;div class="body-text"&gt;
+	     تحياتنا
+		 نقدى
+         
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+            خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailBodyLoanDone" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt; اكتمال التمويل &lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+	div{
+	float:left;
+	}
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عزيزى العميل #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+			تم #STATUS# طلبكم #TYPE# رقم #QUOTATIONNO#
+في تاريخ 00#CREATIONDATE#
+من قبل #BANKNAME#.
+لمزيد من التفاصيل يمكنك زيارة ملفك الشخصي
+        &lt;/div&gt;
+		&lt;br/&gt; 
+		&lt;div&gt;
+		&lt;a href="#URL#" class="btn body-text"&gt;
+       الملف الشخصى
+
+        &lt;/a&gt;
+		&lt;/div&gt;
+		
+        
+     &lt;div class="body-text"&gt;
+	     
+تحياتنا
+نقدى
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+           خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailBodyNewLogin" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt; تسجيل دخول&lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عميلنا العزيز #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+        لقد رصدنا عملية تسجيل دخول جديدة إلى حسابك على منصة نقدي على جهاز 
+		#DEVICE#،
+		إذا كنت أنت من سجل الدخول ليس عليك اتخاذ أي إجراء.
+إذا لم يكن أنت من سجل الدخول، سنساعدك على تأمين حسابك.
+
+        &lt;/div&gt;
+		&lt;br/&gt; 
+       	&lt;br/&gt; 
+        &lt;a href="#URL#" class="btn body-text"&gt;
+        تعيين كلمة مرور
+        &lt;/a&gt;
+     &lt;div class="body-text"&gt;
+ تحياتنا
+نقدي
+         
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+            خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailBodyRecactivateEmail" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt;   تنشيط البريد الالكترونى&lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عميلنا العزيز #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+         الرجاء النقر فوق الزر أدناه لإعادة تنشيط حساب المستخدم الخاص بكم في نقدي.
+
+
+        &lt;/div&gt;
+		&lt;br/&gt; 
+       	&lt;br/&gt; 
+        &lt;a href="#URL#" class="btn body-text"&gt;
+         تنشيط البريد الالكترونى
+        &lt;/a&gt;
+     &lt;div class="body-text"&gt;
+	     الحساب في حال عدم تسجيل الدخول لمدة 3 أشهر متتالية، إذا قمت بتسجيل الدخول خلال 3 أشهر الماضية، فلا داعي لاتخاذ أي إجراء آخر.
+تحياتنا
+نقدي
+         
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+            خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailBodyReSendactivate" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt;   تنشيط البريد الالكترونى&lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عميلنا العزيز #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+         الرجاء النقر فوق الزر أدناه لإعادة تنشيط حساب المستخدم الخاص بكم في نقدي.
+
+
+        &lt;/div&gt;
+		&lt;br/&gt; 
+       	&lt;br/&gt; 
+        &lt;a href="#URL#" class="btn body-text"&gt;
+         تنشيط البريد الالكترونى
+        &lt;/a&gt;
+     &lt;div class="body-text"&gt;
+	     الحساب في حال عدم تسجيل الدخول لمدة 3 أشهر متتالية، إذا قمت بتسجيل الدخول خلال 3 أشهر الماضية، فلا داعي لاتخاذ أي إجراء آخر.
+تحياتنا
+نقدي
+         
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+            خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailBodySubmittedLoanRequest" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt; تم ارسال طلب التمويل &lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+	div{
+	float:left;
+	}
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عزيزي العميل #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+		تم تقديم طلبكم #TYPE# رقم #QUOTATIONNO#
+في تاريخ #CREATIONDATE#
+عبر منصة نقدي لمزيد من التفاصيل يمكنك زيارة ملفك الشخصي.
+        &lt;/div&gt;
+		&lt;br/&gt; 
+		&lt;div&gt;
+		&lt;a href="#URL#" class="btn body-text"&gt;
+       الملف الشخصى
+
+        &lt;/a&gt;
+		&lt;/div&gt;	
+        
+     &lt;div class="body-text"&gt;	     
+تحياتنا
+نقدى
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+           خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailBodyVerifyRegisteration" xml:space="preserve">
+    <value>&lt;!DOCTYPE html&gt;
+&lt;html lang="en" xmlns="http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8" /&gt;
+    &lt;title&gt; تأكيد البريد الالكترونى  &lt;/title&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Cairo" rel="stylesheet"&gt;
+    &lt;link href="https://fonts.googleapis.com/css?family=Tajawal" rel="stylesheet"&gt;
+    &lt;link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"&gt;
+
+    &lt;style&gt;
+        body {
+            background-color: #eee;
+            font-family: Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+        }
+
+        .mail-container {
+            width: 40% !important;
+            text-align: center;
+            margin-left: 30%;
+            padding: 10px 10px 20px 10px;
+            background-color: white;
+            box-shadow: 5px 5px 5px #ddd;
+        }
+
+        .header {
+            width: 100%;
+        }
+
+        .mail-logo {
+            padding-top: 10px;
+        }
+
+        h2 {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .body-text {
+            text-align: right;
+            font-family: 'Tajawal', sans-serif;
+            color: #333;
+            line-height: 20px;
+            padding: 10px 0;
+        }
+
+        .button {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: #fba72f; /* Orange */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .footer {
+            padding: 10px 0;
+            direction: rtl;
+        }
+
+        .social-icons,
+        .links-list {
+            padding-right: 0;
+        }
+
+            .social-icons li,
+            .links-list li {
+                list-style: none;
+                display: inline;
+                padding: 0 2px;
+            }
+
+                .social-icons li img {
+                    width: 32px;
+                    height: 32px;
+                }
+
+                .links-list li a {
+                    font-size: 14px;
+                    color: #333;
+                    text-decoration: none;
+                }
+
+                    .links-list li a:hover {
+                        color: #186a9e;
+                    }
+
+        .copyright {
+            color: #555;
+            font-size: 12px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="mail-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;!-- &lt;img src="cid:mailheader" style="width:100%;" alt="img" /&gt; --&gt;
+            &lt;!-- &lt;img src="cid:companylogo" class="mail-logo" alt="img" /&gt; --&gt;
+        &lt;/div&gt;
+        &lt;h2&gt;
+           عميلنا العزيز #NAME#
+        &lt;/h2&gt;
+        &lt;div class="body-text"&gt;
+            &lt;br /&gt;
+            الرجاء النقر فوق الزر أدناه للتحقق من عنوان بريدك الالكترونى . 
+        &lt;/div&gt;
+		&lt;br/&gt; 
+        &lt;a href="#URL#" class="btn body-text"&gt;
+          التحقق من عنوان البريد األلكتروني
+        &lt;/a&gt;
+     &lt;div class="body-text"&gt;
+	     اذا لم تقم بانشاء حساب ,فلا داعى لاتخاذ اى اجراء اخر         
+		 &lt;/div&gt;
+        &lt;div class="footer"&gt;
+            خطوة نحو المستقبل
+            &lt;ul class="social-icons"&gt;
+                &lt;li&gt;
+                    &lt;a href="https://twitter.com/nqdiksa?s=21&amp;t=geQPm35rLMoqRsaBqJdzAg" target="_blank" title="Twitter"&gt;
+                        &lt;img src="cid:twitter" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;!-- &lt;li&gt; --&gt;
+                    &lt;!-- &lt;a href="https://facebook.com/Bcareksa-115093535762889/" target="_blank" title="Facebook"&gt; --&gt;
+                        &lt;!-- &lt;img src="cid:facebook" alt="img" /&gt; --&gt;
+                    &lt;!-- &lt;/a&gt; --&gt;
+                &lt;!-- &lt;/li&gt; --&gt;
+                &lt;li&gt;
+                    &lt;a href="https://instagram.com/nqdiksa?igshid=YmMyMTA2M2Y=" target="_blank" title="Instagram"&gt;
+                        &lt;img src="cid:instagram" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.linkedin.com/company/nqdi/?viewAsMember=true" target="_blank" title="LinkedIn"&gt;
+                        &lt;img src="cid:linkedin" alt="img" /&gt;
+                    &lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;            
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value>
+  </data>
+  <data name="EmailSubjectConfirmPasswordChange" xml:space="preserve">
+    <value>تأكيد تعيير كامة المرور</value>
+  </data>
+  <data name="EmailSubjectDecactivate" xml:space="preserve">
+    <value>ايقاف الحساب</value>
+  </data>
+  <data name="EmailSubjectForgetpassword" xml:space="preserve">
+    <value>تغيير كلم المرور</value>
+  </data>
+  <data name="EmailSubjectLoanDone" xml:space="preserve">
+    <value>اكتمال التمويل</value>
+  </data>
+  <data name="EmailSubjectNewLogin" xml:space="preserve">
+    <value>تسجيل دخول</value>
+  </data>
+  <data name="EmailSubjectRecactivate" xml:space="preserve">
+    <value>تنشيط الحساب</value>
+  </data>
+  <data name="EmailSubjectReSendactivate" xml:space="preserve">
+    <value>تنشيط الحساب</value>
+  </data>
+  <data name="EmailSubjectSubmittedLoanRequest" xml:space="preserve">
+    <value>تم ارسال طلب التمويل</value>
+  </data>
+  <data name="EmailSubjectVerifyRegisteration" xml:space="preserve">
+    <value>تفعيل البريد الالكترونى</value>
+  </data>
+  <data name="NationalAddressNotifyMessage" xml:space="preserve">
+    <value>عزيزي #NAME# للحصول على التمويل نأمل التسجيل في خدمة العنوان الوطني والمقدمة من سبل عبر الرابط التالي: https://splonline.com.sa/ar/national-address-1/</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>رفض</value>
+  </data>
+  <data name="ResendOTP" xml:space="preserve">
+    <value>عميلنا العزيز #NAME#
+من فضلك سيتم ارسال رقم OTP جديد علي رقم الهاتف المسجل لدي منصه نقدي 
+
+تحياتنا
+نقدي</value>
+  </data>
+  <data name="SMSActivation" xml:space="preserve">
+    <value> عميلنا العزيز #NAME#
+الرجاء استخدام الكود #OTP# للتسجيل في منصة نقدي.
+
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSChangePassword" xml:space="preserve">
+    <value>عميلنا العزيز #NAME#
+تم تغيير كلمةالمرور لحسابك الخاص بك  في نقدي بنجاح في يوم *#DAY# تاريخ #DATE#
+
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSDeactivation" xml:space="preserve">
+    <value>عميلنا العزيز  #NAME# 
+تم تعطيل الحساب الخاص بكم في نقدي بسبب عدم تسجيل الدخول لمدة 3 أشهر متتالية، الرجاء النقر فوق الرابط أدناه لإعادة تنشيط حساب المستخدم الخاص بكم.
+
+
+#URL#
+
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSForgetResetPassword" xml:space="preserve">
+    <value>عميلنا العزيز #NAME#
+الرجاء استخدام الكود#OTP# لأعادة تعيين كلمة المرور الخاصة بحسابك في نقدي.
+
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSLoanDone" xml:space="preserve">
+    <value>عميلنا العزيز #NAME#
+تم #STATUS# طلبكم #TYPE#  رقم #QUOTATIONNO#
+في تاريخ #DATE#
+من قبل #BANK# .
+لمزيد من التفاصيل يمكنك زيارة ملفك الشخصي.
+
+#URL#
+
+
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSLogin" xml:space="preserve">
+    <value>عميلنا العزيز #NAME#
+الرجاء استخدام الكود #OTP# لتسجيل الدخول في منصة نقدي.
+
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSReactivation" xml:space="preserve">
+    <value>عميلنا العزيز  #NAME#
+الرجاء استخدام الكود #OTP# لإعادة تنشيط حساب المستخدم الخاص بكم في نقدي.
+
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSSubmitLoanRequest" xml:space="preserve">
+    <value>عميلنا العزيز #NAME# 
+الرجاء استخدام الكود #OTP#  لتأكيد  طلب التمويل إلى #PROVIDER# عبر منصة نقدي
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSSubmittedLoanRequest" xml:space="preserve">
+    <value>عميلنا العزيز #NAME#
+تم تقديم طلبكم #TYPE# رقم #QUOTATIONNO#
+في تاريخ #DATE#
+عبر منصة نقدي، لمزيد من التفاصيل يمكنك زيارة ملفك الشخصي.
+
+#URL#
+
+تحياتنا
+نقدي.</value>
+  </data>
+  <data name="SMSUpdateUserInfo" xml:space="preserve">
+    <value>عميلنا العزيز #NAME#
+الرجاء استخدام الكود  #OTP# لتعديل البيانات الخاصة بك
+
+تحياتنا
+نقدي</value>
+  </data>
+  <data name="SMSVerifyOtpRegister" xml:space="preserve">
+    <value>عميلنا العزيز #NAME#
+الرجاء استخدام الكود  #OTP# للتسجيل في منصة نقدي.
+
+تحياتنا
+نقدي</value>
+  </data>
+</root>

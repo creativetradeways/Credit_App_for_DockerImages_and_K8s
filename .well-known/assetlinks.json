@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "com.credit.app.android",
+      "package_name": "com.credit.app.android",
+      "sha256_cert_fingerprints": [
+        "E2:63:E1:0E:F9:FA:6F:72:F0:6B:73:30:08:A9:BD:DF:47:F4:B2:F9:84:23:3F:1F:5B:BE:1E:8D:CD:A4:B0:53"
+      ]
+    }
+  }
+]

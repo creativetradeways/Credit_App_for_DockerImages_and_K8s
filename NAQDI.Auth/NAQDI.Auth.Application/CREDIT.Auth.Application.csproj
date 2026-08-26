@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Services\Employee\**" />
+    <Compile Remove="Services\Log\**" />
+    <EmbeddedResource Remove="Services\Employee\**" />
+    <EmbeddedResource Remove="Services\Log\**" />
+    <None Remove="Services\Employee\**" />
+    <None Remove="Services\Log\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Services\EntityDto.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
+    <PackageReference Include="FluentValidation" Version="10.3.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.0-preview.2.25163.2" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Refit" Version="8.0.0" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.1" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+	  <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\NAQDI.Core\CREDIT.Core.csproj" />
+    <ProjectReference Include="..\..\NAQDI.Integration\NAQDI.Integration.Application\CREDIT.Integration.Application.csproj" />
+    <ProjectReference Include="..\NAQDI.Auth.Core\CREDIT.Auth.Core.csproj" />
+    <ProjectReference Include="..\NAQDI.Auth.Infrastructure.Notification\CREDIT.Auth.Infrastructure.Notification.csproj" />
+    <ProjectReference Include="..\NAQDI.Auth.Infrastructure\CREDIT.Auth.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

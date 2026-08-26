@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Auth.API", "NAQDI.Auth.API\NAQDI.Auth.API.csproj", "{65C85C94-BE89-488D-8117-1DB73F88DB89}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Auth.Application", "NAQDI.Auth.Application\NAQDI.Auth.Application.csproj", "{D6AA460A-FEA6-48F5-96F3-484346AAFD89}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Auth.Core", "NAQDI.Auth.Core\NAQDI.Auth.Core.csproj", "{8F009F5C-324D-44B6-A60F-BEE4F78C5F10}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Auth.Infrastructure", "NAQDI.Auth.Infrastructure\NAQDI.Auth.Infrastructure.csproj", "{7AEDAEFB-D9D3-466D-948D-9CDF43466122}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NAQDI.Auth.Infrastructure.Notification", "NAQDI.Auth.Infrastructure.Notification\NAQDI.Auth.Infrastructure.Notification.csproj", "{9571AB2A-86FB-4E9E-AD0B-56E164A4162D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65C85C94-BE89-488D-8117-1DB73F88DB89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65C85C94-BE89-488D-8117-1DB73F88DB89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65C85C94-BE89-488D-8117-1DB73F88DB89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65C85C94-BE89-488D-8117-1DB73F88DB89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6AA460A-FEA6-48F5-96F3-484346AAFD89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6AA460A-FEA6-48F5-96F3-484346AAFD89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6AA460A-FEA6-48F5-96F3-484346AAFD89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6AA460A-FEA6-48F5-96F3-484346AAFD89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F009F5C-324D-44B6-A60F-BEE4F78C5F10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F009F5C-324D-44B6-A60F-BEE4F78C5F10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F009F5C-324D-44B6-A60F-BEE4F78C5F10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F009F5C-324D-44B6-A60F-BEE4F78C5F10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7AEDAEFB-D9D3-466D-948D-9CDF43466122}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7AEDAEFB-D9D3-466D-948D-9CDF43466122}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7AEDAEFB-D9D3-466D-948D-9CDF43466122}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7AEDAEFB-D9D3-466D-948D-9CDF43466122}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9571AB2A-86FB-4E9E-AD0B-56E164A4162D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9571AB2A-86FB-4E9E-AD0B-56E164A4162D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9571AB2A-86FB-4E9E-AD0B-56E164A4162D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9571AB2A-86FB-4E9E-AD0B-56E164A4162D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7D66B1EC-D350-4087-BE08-D324A6EBAD51}
+	EndGlobalSection
+EndGlobal

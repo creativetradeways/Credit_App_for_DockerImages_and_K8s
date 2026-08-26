@@ -1,0 +1,12 @@
+[
+  {
+    "Id": 1,
+    "ReportType": "NQDIInvoice",
+    "TemplateRelativePath": "NQDIInvoiceTemplate.docx"
+  },
+  {
+    "Id": 2,
+    "ReportType": "NQDIAgreement",
+    "TemplateRelativePath": "NQDIAgreementTemplate.docx"
+  }
+]

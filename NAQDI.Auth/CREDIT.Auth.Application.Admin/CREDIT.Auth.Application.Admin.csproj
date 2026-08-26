@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Refit" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\NAQDI.Integration\NAQDI.Integration.Application\CREDIT.Integration.Application.csproj" />
+    <ProjectReference Include="..\NAQDI.Auth.Core\CREDIT.Auth.Core.csproj" />
+    <ProjectReference Include="..\NAQDI.Auth.Infrastructure.Notification\CREDIT.Auth.Infrastructure.Notification.csproj" />
+    <ProjectReference Include="..\NAQDI.Auth.Infrastructure\CREDIT.Auth.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

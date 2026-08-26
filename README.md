@@ -1,0 +1,6 @@
+[![PersonalLoan_Testing](https://github.com/BcareTameenk/NAQDI/actions/workflows/PersonalLoan_Testing.yaml/badge.svg)](https://github.com/BcareTameenk/NAQDI/actions/workflows/PersonalLoan_Testing.yaml)<br />
+[![PersonalLoan_Staging](https://github.com/BcareTameenk/NAQDI/actions/workflows/PersonalLoan_Staging.yaml/badge.svg)](https://github.com/BcareTameenk/NAQDI/actions/workflows/PersonalLoan_Staging.yaml)<br />
+[![CreditCard_Testing](https://github.com/BcareTameenk/NAQDI/actions/workflows/CreditCard_Testing.yaml/badge.svg)](https://github.com/BcareTameenk/NAQDI/actions/workflows/CreditCard_Testing.yaml)<br />
+[![CreditCard_Staging](https://github.com/BcareTameenk/NAQDI/actions/workflows/CreditCard_Staging.yaml/badge.svg)](https://github.com/BcareTameenk/NAQDI/actions/workflows/CreditCard_Staging.yaml)<br />
+[![AutoLeasing_Testing](https://github.com/BcareTameenk/NAQDI/actions/workflows/AutoLeasing_Testing.yaml/badge.svg)](https://github.com/BcareTameenk/NAQDI/actions/workflows/AutoLeasing_Testing.yaml)<br />
+[![AutoLeasing_Staging](https://github.com/BcareTameenk/NAQDI/actions/workflows/AutoLeasing_Staging.yaml/badge.svg)](https://github.com/BcareTameenk/NAQDI/actions/workflows/AutoLeasing_Staging.yaml)

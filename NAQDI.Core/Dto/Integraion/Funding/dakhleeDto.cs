@@ -1,0 +1,30 @@
+
+namespace CREDIT.Core.Dto.Integraion.Funding
+{
+    public class ClientSalary
+    {
+        public string FullName { set; get; }
+        public string? BasicWage { get; set; }
+        public string? HousingAllowance { get; set; }
+        public string? OtherAllowance { get; set; }
+        public string EmployerName { get; set; }
+        public string WorkingMonths { get; set; }
+        public string EmploymentStatus { get; set; }
+        //government section
+        public string EmployeeNameAr { get; set; }
+        public string EmployeeNameEn { get; set; }
+        public string AgencyCode { get; set; }
+        public string AgencyName { get; set; }
+        public string AccountNumber { get; set; }
+        public string BankCode { get; set; }
+        public string BankName { get; set; }
+        public string EmployeeJobNumber { get; set; }
+        public string EmployeeJobTitle { get; set; }
+        public string AgencyEmploymentDate { get; set; }
+        public string PayMonth { get; set; }
+        public string BasicSalary { get; set; }
+        public string TotalAllownces { get; set; }
+        public string TotalDeductions { get; set; }
+        public string NetSalary { get; set; }
+    }
+}

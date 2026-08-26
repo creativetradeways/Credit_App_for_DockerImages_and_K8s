@@ -1,0 +1,50 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Services\Employee\**" />
+    <EmbeddedResource Remove="Services\Employee\**" />
+    <None Remove="Services\Employee\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Services\EntityDto.cs" />
+    <Compile Remove="Services\Interfaces\IInquiryRequestService.cs" />
+    <Compile Remove="Services\UseCases\InquiryRequestService.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
+    <PackageReference Include="FluentValidation" Version="10.3.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.0-preview.2.25163.2" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="QRCoder" Version="1.4.3" />
+    <PackageReference Include="Refit" Version="8.0.0" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+	  <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\CREDIT.Application.Calculators\CREDIT.Application.Calculators.csproj" />
+    <ProjectReference Include="..\..\CREDIT.Application.Contract\CREDIT.Application.Contract.csproj" />
+    <ProjectReference Include="..\..\Credit.Integration.Application.Provider\Credit.Integration.Application.Providers.csproj" />
+    <ProjectReference Include="..\..\NAQDI.Application.DTO\CREDIT.Application.DTO.csproj" />
+    <ProjectReference Include="..\..\NAQDI.Auth\NAQDI.Auth.Application\CREDIT.Auth.Application.csproj" />
+    <ProjectReference Include="..\..\NAQDI.Auth\NAQDI.Auth.Infrastructure.Notification\CREDIT.Auth.Infrastructure.Notification.csproj" />
+    <ProjectReference Include="..\..\NAQDI.Core\CREDIT.Core.csproj" />
+    <ProjectReference Include="..\..\NAQDI.Infrastructure\CREDIT.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\NAQDI.Integration\NAQDI.Integration.Application\CREDIT.Integration.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Services\FinalApprovalRequests\Commands\" />
+  </ItemGroup>
+
+</Project>

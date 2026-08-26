@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: auth-api-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: auth-api-deployment
+  template:
+    metadata:
+      labels:
+        app: auth-api-deployment
+    spec:
+      containers:
+      - name: auth-api-container
+        image: cred-auth-img-1:local
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8080
