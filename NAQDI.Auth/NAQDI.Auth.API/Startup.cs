@@ -50,6 +50,7 @@ namespace CREDIT.Auth.API
 
     //test
 
+
     public class Startup
     {
 
