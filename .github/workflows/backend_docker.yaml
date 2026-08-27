@@ -6,6 +6,10 @@ on:
     branches:
       - master
 
+permissions:
+  contents: read
+  packages: write
+
 jobs:
   docker-build:
     runs-on: ubuntu-latest
@@ -14,6 +18,17 @@ jobs:
 
       - name: Checkout
         uses: actions/checkout@v4
+
+      # =========================
+      # LOGIN TO GHCR
+      # =========================
+
+      - name: Login to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
 
       # =========================
       # AUTH
@@ -26,6 +41,16 @@ jobs:
             -t cred-auth-img:latest \
             .
 
+      - name: Tag Auth Image
+        run: |
+          docker tag cred-auth-img:latest \
+            ghcr.io/${{ github.repository_owner }}/cred-auth-img:latest
+
+      - name: Push Auth Image
+        run: |
+          docker push \
+            ghcr.io/${{ github.repository_owner }}/cred-auth-img:latest
+
       # =========================
       # INTEGRATION
       # =========================
@@ -37,6 +62,16 @@ jobs:
             -t cred-int-img:latest \
             .
 
+      - name: Tag Integration Image
+        run: |
+          docker tag cred-int-img:latest \
+            ghcr.io/${{ github.repository_owner }}/cred-int-img:latest
+
+      - name: Push Integration Image
+        run: |
+          docker push \
+            ghcr.io/${{ github.repository_owner }}/cred-int-img:latest
+
       # =========================
       # GATEWAY
       # =========================
@@ -47,3 +82,13 @@ jobs:
             -f Gateway/Dockerfile \
             -t yarp-gateway-img:latest \
             .
+
+      - name: Tag Gateway Image
+        run: |
+          docker tag yarp-gateway-img:latest \
+            ghcr.io/${{ github.repository_owner }}/yarp-gateway-img:latest
+
+      - name: Push Gateway Image
+        run: |
+          docker push \
+            ghcr.io/${{ github.repository_owner }}/yarp-gateway-img:latest

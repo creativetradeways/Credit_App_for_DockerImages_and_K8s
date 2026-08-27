@@ -1,0 +1,49 @@
+name: Backend Docker Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+
+jobs:
+  docker-build:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # =========================
+      # AUTH
+      # =========================
+
+      - name: Build Auth Image
+        run: |
+          docker build \
+            -f NAQDI.Auth/NAQDI.Auth.API/Dockerfile \
+            -t cred-auth-img:latest \
+            .
+
+      # =========================
+      # INTEGRATION
+      # =========================
+
+      - name: Build Integration Image
+        run: |
+          docker build \
+            -f NAQDI.Integration/NAQDI.Integration.API/Dockerfile \
+            -t cred-int-img:latest \
+            .
+
+      # =========================
+      # GATEWAY
+      # =========================
+
+      - name: Build Gateway Image
+        run: |
+          docker build \
+            -f Gateway/Dockerfile \
+            -t yarp-gateway-img:latest \
+            .
